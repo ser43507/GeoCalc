@@ -1,20 +1,75 @@
-// GeoCalc.cpp : This file contains the 'main' function. Program execution begins and ends there.
-//
+/*
+* File: GeoCalc
+* Programmer: Sarah Roberts
+* Date: 10/5/2025
+*/
+// This program is designed to calculate the area of specific geometric shapes
 
 #include <iostream>
+#include <cmath>
+
+using namespace std; 
 
 int main()
 {
-    std::cout << "Hello World!\n";
+	//menu 
+
+	int var; 
+
+	cout << " Geometry Calculator " << endl;
+	cout << " 1. Calculate the Area of a Circle.\n"; 
+	cout << " 2. Calculate the Area of a Rectangle.\n";
+	cout << " 3. Calculate the Area of a Triangle. \n";
+	cout << " 4. Quit. \n"; 
+	cout << "Enter your choice (1-4)\n : "; 
+
+	cin >> var; 
+
+
+	if (var == 1) { 
+
+		const double PI = 3.14159;
+		double area, radius; 
+
+		cout << "What is the radius of the circle?\n"; 
+		cin >> radius; 
+		area = PI * pow(radius, 2.0); 
+		cout << "The area is " << area << endl; 
+
+	}
+	 else if (var == 2) {
+
+		double length, width, area;
+
+		cout << "What is the lenght of the rectangle?\n";
+		cin >> length;
+		cout << "What is the width of the rectangle?\n";
+		cin >> width; 
+		area = length * width;
+		cout << "The area is " << area << endl;
+
+	}
+	else if (var == 3) {
+
+		double Blength, height, area; 
+
+		cout << "What is the length of the triangle's base?"; 
+		cin >> Blength; 
+		cout << "What is the height of the triangle?";
+		cin >> height;
+		area = Blength * height * .5; 
+		cout << "The area is " << area << endl;
+
+	}
+	else if (var == 4) {
+		
+	}
+	else {
+		cout << "Error : number is out of range (1-4).\n"; 
+	}
+
+	return 0; 
+
 }
 
-// Run program: Ctrl + F5 or Debug > Start Without Debugging menu
-// Debug program: F5 or Debug > Start Debugging menu
 
-// Tips for Getting Started: 
-//   1. Use the Solution Explorer window to add/manage files
-//   2. Use the Team Explorer window to connect to source control
-//   3. Use the Output window to see build output and other messages
-//   4. Use the Error List window to view errors
-//   5. Go to Project > Add New Item to create new code files, or Project > Add Existing Item to add existing code files to the project
-//   6. In the future, to open this project again, go to File > Open > Project and select the .sln file
